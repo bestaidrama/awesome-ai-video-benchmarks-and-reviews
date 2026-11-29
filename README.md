@@ -30,6 +30,7 @@ Where models are voted on or measured. Read the method on each page before quoti
 - [LLM Stats — video creation leaderboard](https://llm-stats.com/leaderboards/best-ai-for-video-creation) — Video models ranked by blind human votes with a TrueSkill rating.
 - [LMArena — Text-to-Video leaderboard](https://lmarena.ai/leaderboard/text-to-video) — Crowd-voted arena leaderboard for text-to-video models.
 - [Rapidata benchmarks](https://rapidata.ai/leaderboard) — Human-preference benchmarks for video models, including a world-model physics test.
+- [ShotRig](https://shotrig.com/) — Independent AI cinema benchmark studio publishing standardized multi-shot continuity tests, a 615-project empirical retry-cost study, and a dated commercial-rights matrix alongside an open 8D video-to-prompt schema.
 - [T2V-CompBench](https://t2v-compbench.github.io/) — Benchmark for compositional text-to-video generation.
 - [VBench leaderboard](https://huggingface.co/spaces/Vchitect/VBench_Leaderboard) — Academic benchmark scoring video models on 16 dimensions, hosted on Hugging Face.
 - [VibeDex — AI video leaderboard](https://vibedex.ai/video-leaderboard) — Video models scored out of five, with the price per video beside each score.
