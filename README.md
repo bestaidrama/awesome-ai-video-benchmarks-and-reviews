@@ -45,6 +45,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [AI Trendz](https://aitrendz.xyz/) — AI tools directory.
 - [AI TV Show Maker](https://aitvshowmaker.com/) — Delivery specs for landscape AI video, as each vendor states them. Data: CSV, ODbL 1.0.
 - [AI Valley](https://www.aivalley.ai/) — Directory of new AI tools and prompts.
+- [AI Video & Image API Pricing Benchmark](https://github.com/asd1234455656/ai-video-image-api-benchmark) — Open-source JSON-backed USD/RMB pricing and capability register for Seedance 2.0, Wan 3.0, MiniMax H3, Seedream 5.5, and GPT-Image-2.6 APIs, verified December 2026.
 - [AI Video Rated](https://aivideorated.com/) — What each video generator's own policy lets you put on screen. Data: CSV, CC BY-SA 4.0.
 - [AIDramaGuide](https://aidramaguide.com/) — Where each AI video tool documents each step. Data: CSV, CC BY 4.0.
 - [AIMovieCourse](https://aimoviecourse.com/) — What AI filmmaking courses say about themselves. Data: CSV, CC BY 4.0.
