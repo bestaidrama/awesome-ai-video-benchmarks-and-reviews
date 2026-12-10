@@ -105,6 +105,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [Toolify](https://www.toolify.ai/) — AI tool directory with traffic estimates per tool.
 - [Uneed](https://www.uneed.best/) — Daily product launches with community votes.
 - [Unite.AI — Best AI video generators](https://www.unite.ai/best-ai-video-generators/) — A monthly-updated list of ten AI video generators.
+- [vflow](https://vflow.live/tools/) — Curated register of 135 active open-source AI video tools (500+ stars, updated within 6 months) and 123 coding-agent video skills with license and API-key annotations, plus 14,000+ structured AI video prompts.
 - [VideoGenReview](https://videogenreview.com/) — What each AI video model's release notes say changed. Data: CSV, CC BY 4.0.
 - [Zapier — The best AI video generators](https://zapier.com/blog/best-ai-video-generator/) — A tested roundup of 16 AI video generators, updated for 2026.
 
