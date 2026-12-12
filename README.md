@@ -77,6 +77,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [G2 Learn — Best AI video generators](https://learn.g2.com/best-ai-video-generators) — G2's editorial roundup, drawing on its user reviews.
 - [GateTrue](https://gatetrue.com/) — What each generator documents about marking its output. Data: CSV, CC BY 4.0.
 - [Insidr.ai](https://www.insidr.ai/ai-tools/) — Directory of 500+ AI tools by category.
+- [Kunavo — Seedance 2.0 Mini, Fast, 2 and 2.5](https://kunavo.com/guides/seedance-2-mini-vs-fast-vs-2-vs-2-5) — A provider-run comparison from November 26, 2026 publishes the same prompt, one five-second 720p clip per model, the charge and the completion time for each run.
 - [Launching Next](https://www.launchingnext.com/) — New startup listings, updated daily.
 - [LLMSwaps](https://llmswaps.com/) — Announced end dates for video models, and which apps still carry them. Data: CSV, CC0 1.0.
 - [NodeValid](https://nodevalid.com/) — Published video-model weights, licences and hardware notes. Data: CSV, CC0 1.0.
