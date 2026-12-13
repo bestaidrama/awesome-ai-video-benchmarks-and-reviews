@@ -76,6 +76,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [FutureTools](https://www.futuretools.io/) — Matt Wolfe's curated AI tool directory.
 - [G2 Learn — Best AI video generators](https://learn.g2.com/best-ai-video-generators) — G2's editorial roundup, drawing on its user reviews.
 - [GateTrue](https://gatetrue.com/) — What each generator documents about marking its output. Data: CSV, CC BY 4.0.
+- [HappyWan Studio — HappyWan vs Seedance 2.5](https://www.happywan.stream/happywan-vs-seedance-2-5/) — HappyWan and Seedance 2.5 run on the same four prompts (dialogue, a pour, three shots, a vault), first take of each, with the specs side by side.
 - [Insidr.ai](https://www.insidr.ai/ai-tools/) — Directory of 500+ AI tools by category.
 - [Launching Next](https://www.launchingnext.com/) — New startup listings, updated daily.
 - [LLMSwaps](https://llmswaps.com/) — Announced end dates for video models, and which apps still carry them. Data: CSV, CC0 1.0.
