@@ -25,6 +25,7 @@ Three editorial picks: a register that prices every channel by the second with t
 Where models are voted on or measured. Read the method on each page before quoting a number.
 
 - [Artificial Analysis — Text to Video leaderboard](https://artificialanalysis.ai/video/leaderboard/text-to-video) — Blind pairwise human votes on text-to-video models, published as an Elo leaderboard; an image-to-video board sits beside it.
+- [Awesome AI Video & Image Benchmarks (2026)](https://github.com/WeryAI-Developer/awesome-ai-video-benchmarks) — Open-source MIT benchmark suite of 50 standardized cross-model prompts (Markdown/JSON/CSV), model spec matrices, and a 5-axis scoring rubric for Seedance 2.5, Kling 4.0/3.0, Veo 3.1, Runway Gen-4.5, and GPT Image 2.5/2.6.
 - [EvalCrafter](https://evalcrafter.github.io/) — Benchmark and evaluation toolkit for video generation models, with a public leaderboard.
 - [Hugging Face — text-to-video models](https://huggingface.co/models?pipeline_tag=text-to-video) — Every text-to-video checkpoint uploaded to the Hub, with model cards and licences.
 - [LLM Stats — video creation leaderboard](https://llm-stats.com/leaderboards/best-ai-for-video-creation) — Video models ranked by blind human votes with a TrueSkill rating.
