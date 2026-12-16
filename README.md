@@ -106,6 +106,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [Uneed](https://www.uneed.best/) — Daily product launches with community votes.
 - [Unite.AI — Best AI video generators](https://www.unite.ai/best-ai-video-generators/) — A monthly-updated list of ten AI video generators.
 - [VideoGenReview](https://videogenreview.com/) — What each AI video model's release notes say changed. Data: CSV, CC BY 4.0.
+- [VidFare](https://vidfare.com/) — What AI video generation costs per second across sellers and plans, with each price copied from the seller's own pricing page and saved with the date it was checked. Data: JSON.
 - [Zapier — The best AI video generators](https://zapier.com/blog/best-ai-video-generator/) — A tested roundup of 16 AI video generators, updated for 2026.
 
 ## News and communities
