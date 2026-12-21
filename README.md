@@ -29,6 +29,7 @@ Where models are voted on or measured. Read the method on each page before quoti
 - [Hugging Face — text-to-video models](https://huggingface.co/models?pipeline_tag=text-to-video) — Every text-to-video checkpoint uploaded to the Hub, with model cards and licences.
 - [LLM Stats — video creation leaderboard](https://llm-stats.com/leaderboards/best-ai-for-video-creation) — Video models ranked by blind human votes with a TrueSkill rating.
 - [LMArena — Text-to-Video leaderboard](https://lmarena.ai/leaderboard/text-to-video) — Crowd-voted arena leaderboard for text-to-video models.
+- [ModelHub — live AI video model telemetry](https://modelhub.cc/en/stats) — Public runtime dashboard tracking live generation success rates, completion latency, and per-second pricing across Seedance, Kling, Veo, and Wan routes (no rankings or affiliate links).
 - [Rapidata benchmarks](https://rapidata.ai/leaderboard) — Human-preference benchmarks for video models, including a world-model physics test.
 - [T2V-CompBench](https://t2v-compbench.github.io/) — Benchmark for compositional text-to-video generation.
 - [VBench leaderboard](https://huggingface.co/spaces/Vchitect/VBench_Leaderboard) — Academic benchmark scoring video models on 16 dimensions, hosted on Hugging Face.
