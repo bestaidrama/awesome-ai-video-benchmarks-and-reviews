@@ -39,6 +39,7 @@ Where models are voted on or measured. Read the method on each page before quoti
 Hands-on roundups, user-review platforms, tool directories, and registers that quote each vendor's own pages with the reading date. Alphabetical.
 
 - [AI Drama Tools](https://aidramatools.com/) — Which AI tool makers keep a page for each production task. Data: CSV, CC BY 4.0.
+- [Best AI Video Generator](https://bestaivideogenerator.io) — Independent directory and side-by-side comparison of text-to-video and image-to-video AI generators.
 - [AI Episode Maker](https://aiepisodemaker.com/) — What happens inside one AI-made episode: units, redos, versions and the cut. Data: CSV, ODC-By 1.0.
 - [AI Tool Mall](https://aitoolmall.com/) — AI tool directory with categories and search.
 - [AI Tools Arena](https://aitoolsarena.com/) — AI tools list by category.
