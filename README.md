@@ -53,6 +53,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [AIShortFilmHub](https://aishortfilmhub.com/) — Entry rules for AI-made films. Data: CSV, CC BY-SA 4.0.
 - [aitools.fyi](https://aitools.fyi/) — AI tool directory with short reviews.
 - [aitools.inc](https://aitools.inc/) — AI tools directory with use-case filters.
+- [aivd.ai — AI Video Cost Per Second](https://aivd.ai/pricing/ai-video-cost-per-second) — Per-second and per-clip credit/USD pricing register across 19 live AI video models (Seedance 2.6, Kling 4.5, Veo 3.1, HappyWan, Wan 3.0) with downloadable CSV snapshots.
 - [AITopTools](https://aitoptools.com/) — AI tool directory updated daily.
 - [Aixploria](https://www.aixploria.com/en/) — AI tool directory organised by category.
 - [AlternativeTo — video and movies](https://alternativeto.net/category/video/) — Crowd-sourced alternatives to any video app.
