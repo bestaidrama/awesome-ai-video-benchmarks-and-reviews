@@ -55,6 +55,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [aitools.inc](https://aitools.inc/) — AI tools directory with use-case filters.
 - [AITopTools](https://aitoptools.com/) — AI tool directory updated daily.
 - [Aixploria](https://www.aixploria.com/en/) — AI tool directory organised by category.
+- [AIVD — AI Video Cost per Second](https://aivd.ai/pricing/ai-video-cost-per-second) — Live per-second credit and US$ cost register across 19+ AI video models (Seedance 2.6, Kling 4.5, Veo 3.1, HappyWan, Wan 3.0) with a public CSV export ([video-model-costs.csv](https://aivd.ai/video-model-costs.csv)).
 - [AlternativeTo — video and movies](https://alternativeto.net/category/video/) — Crowd-sourced alternatives to any video app.
 - [AreaAudit](https://areaaudit.com/) — Which languages each generator says it supports, and where. Data: CSV, ODbL 1.0.
 - [BetaList](https://betalist.com/) — Early-access listings for new startups, including AI video tools.
