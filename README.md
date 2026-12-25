@@ -47,6 +47,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [AI Valley](https://www.aivalley.ai/) — Directory of new AI tools and prompts.
 - [AI Video Rated](https://aivideorated.com/) — What each video generator's own policy lets you put on screen. Data: CSV, CC BY-SA 4.0.
 - [AIDramaGuide](https://aidramaguide.com/) — Where each AI video tool documents each step. Data: CSV, CC BY 4.0.
+- [AIGC Ultra Prompt](https://prompts.aigcultra.com/videos) — Compares outputs for 29 shared prompts with links to the original [Rapidata videos](https://huggingface.co/datasets/Rapidata/text-2-video-human-preferences-seedance-1-pro).
 - [AIMovieCourse](https://aimoviecourse.com/) — What AI filmmaking courses say about themselves. Data: CSV, CC BY 4.0.
 - [AIMovieToolkit](https://aimovietoolkit.com/) — How AI video tools plug into a pipeline. Data: CSV, CC BY 4.0.
 - [AISeriesMaker](https://aiseriesmaker.com/) — The plan limits behind an AI series. Data: CSV, ODbL 1.0.
