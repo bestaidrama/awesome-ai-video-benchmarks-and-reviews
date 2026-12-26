@@ -42,6 +42,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [AI Episode Maker](https://aiepisodemaker.com/) — What happens inside one AI-made episode: units, redos, versions and the cut. Data: CSV, ODC-By 1.0.
 - [AI Tool Mall](https://aitoolmall.com/) — AI tool directory with categories and search.
 - [AI Tools Arena](https://aitoolsarena.com/) — AI tools list by category.
+- [AI Tools Matchup — AI video pricing & rights](https://aitoolsmatchup.com/image-video-ai/ai-video-generator-pricing-commercial-rights/) — Compares late-2026 credit burn, plan pricing, and commercial-rights clauses for Runway, Kling AI, Google Veo 3.1, and Luma from each vendor's published pricing and terms pages.
 - [AI Trendz](https://aitrendz.xyz/) — AI tools directory.
 - [AI TV Show Maker](https://aitvshowmaker.com/) — Delivery specs for landscape AI video, as each vendor states them. Data: CSV, ODbL 1.0.
 - [AI Valley](https://www.aivalley.ai/) — Directory of new AI tools and prompts.
