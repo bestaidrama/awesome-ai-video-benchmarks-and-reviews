@@ -40,6 +40,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 
 - [AI Drama Tools](https://aidramatools.com/) — Which AI tool makers keep a page for each production task. Data: CSV, CC BY 4.0.
 - [AI Episode Maker](https://aiepisodemaker.com/) — What happens inside one AI-made episode: units, redos, versions and the cut. Data: CSV, ODC-By 1.0.
+- [AI Film & Video Tools](https://aifilmhq.com/) — Directory of AI tools for filmmakers and video creators, with each entry linked to its primary source.
 - [AI Tool Mall](https://aitoolmall.com/) — AI tool directory with categories and search.
 - [AI Tools Arena](https://aitoolsarena.com/) — AI tools list by category.
 - [AI Trendz](https://aitrendz.xyz/) — AI tools directory.
