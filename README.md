@@ -64,6 +64,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [Capterra — AI video generator software](https://www.capterra.com/ai-video-generator-software/) — AI video generator software ranked by user ratings and recommendation rates.
 - [Civitai](https://civitai.com/models) — Community hub for open model checkpoints and LoRAs, including video models.
 - [CNET — Best AI video generators](https://www.cnet.com/tech/services-and-software/best-ai-video-generators/) — Hands-on tests of the major video models, updated for 2026.
+- [ContentRoof AI Video Benchmarks](https://github.com/ranausmanai/ai-video-benchmarks-2027) — Date-stamped CSV datasets of AI video tool pricing, iPhone AI video apps, agency explainer rates, faceless channel RPMs, and platform ranking signals. Data: CSV, CC BY 4.0.
 - [Crozdesk](https://crozdesk.com/) — Business software search with reviews and rankings.
 - [Cybernews — Best AI video generation tools](https://cybernews.com/ai-tools/best-ai-video-generators/) — A roundup of 16 AI video generation tools for 2026.
 - [Dang.ai](https://dang.ai/) — AI tools directory.
