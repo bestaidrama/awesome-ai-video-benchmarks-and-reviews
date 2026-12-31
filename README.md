@@ -30,6 +30,7 @@ Where models are voted on or measured. Read the method on each page before quoti
 - [LLM Stats — video creation leaderboard](https://llm-stats.com/leaderboards/best-ai-for-video-creation) — Video models ranked by blind human votes with a TrueSkill rating.
 - [LMArena — Text-to-Video leaderboard](https://lmarena.ai/leaderboard/text-to-video) — Crowd-voted arena leaderboard for text-to-video models.
 - [Rapidata benchmarks](https://rapidata.ai/leaderboard) — Human-preference benchmarks for video models, including a world-model physics test.
+- [Revana — AI Video API Latency & Delivery Benchmark](https://revana.si/blog/ai-video-api-benchmark) — Weekly p50/p95 generation times and delivery rates across Seedance, Veo, Kling, Wan, and MiniMax measured from 200,000+ production API jobs, with a downloadable CSV.
 - [T2V-CompBench](https://t2v-compbench.github.io/) — Benchmark for compositional text-to-video generation.
 - [VBench leaderboard](https://huggingface.co/spaces/Vchitect/VBench_Leaderboard) — Academic benchmark scoring video models on 16 dimensions, hosted on Hugging Face.
 - [VibeDex — AI video leaderboard](https://vibedex.ai/video-leaderboard) — Video models scored out of five, with the price per video beside each score.
@@ -41,6 +42,7 @@ Hands-on roundups, user-review platforms, tool directories, and registers that q
 - [AI Drama Tools](https://aidramatools.com/) — Which AI tool makers keep a page for each production task. Data: CSV, CC BY 4.0.
 - [AI Episode Maker](https://aiepisodemaker.com/) — What happens inside one AI-made episode: units, redos, versions and the cut. Data: CSV, ODC-By 1.0.
 - [AI Tool Mall](https://aitoolmall.com/) — AI tool directory with categories and search.
+- [AI Video API Pricing 2027](https://github.com/Aribk7/ai-video-api-pricing-2027) — Public per-second video and per-image API pricing register with a live Python price fetcher script across 180+ models.
 - [AI Tools Arena](https://aitoolsarena.com/) — AI tools list by category.
 - [AI Trendz](https://aitrendz.xyz/) — AI tools directory.
 - [AI TV Show Maker](https://aitvshowmaker.com/) — Delivery specs for landscape AI video, as each vendor states them. Data: CSV, ODbL 1.0.
